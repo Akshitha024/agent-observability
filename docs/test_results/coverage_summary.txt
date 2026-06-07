@@ -1,0 +1,21 @@
+......                                                                   [100%]
+================================ tests coverage ================================
+_______________ coverage: platform darwin, python 3.13.3-final-0 _______________
+
+Name                             Stmts   Miss  Cover
+----------------------------------------------------
+src/aobs/__init__.py                 1      0   100%
+src/aobs/cli/__init__.py             0      0   100%
+src/aobs/cli/main.py                17     17     0%
+src/aobs/exporters/__init__.py       0      0   100%
+src/aobs/runner.py                  27      0   100%
+src/aobs/spans/__init__.py           0      0   100%
+src/aobs/spans/recorder.py          50      0   100%
+src/aobs/trace/__init__.py           0      0   100%
+src/aobs/trace/summarize.py         10      0   100%
+src/aobs/types.py                   31      1    97%
+src/aobs/viz/__init__.py             0      0   100%
+src/aobs/viz/charts.py              68      0   100%
+----------------------------------------------------
+TOTAL                              204     18    91%
+6 passed in 0.76s

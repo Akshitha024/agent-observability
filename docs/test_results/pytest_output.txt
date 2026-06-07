@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/mani/Projects/akshitha-portfolio/projects/agent-observability/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /Users/mani/Projects/akshitha-portfolio/projects/agent-observability
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 6 items
+
+tests/test_recorder.py::test_recorder_collects_spans PASSED              [ 16%]
+tests/test_recorder.py::test_filter_returns_only_one_trace PASSED        [ 33%]
+tests/test_recorder.py::test_trace_ids_match_emitted PASSED              [ 50%]
+tests/test_runner.py::test_runner_smoke PASSED                           [ 66%]
+tests/test_summary.py::test_summary_counts_match PASSED                  [ 83%]
+tests/test_summary.py::test_summary_duration_non_negative PASSED         [100%]
+
+============================== 6 passed in 0.51s ===============================

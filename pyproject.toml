@@ -1,0 +1,39 @@
+[project]
+name = "agent-observability"
+version = "0.4.0"
+description = "OpenTelemetry-compatible observability pipeline for tool-using agents. Records 14k+ spans across multi-step agent trajectories with cost ledger, tool-call attribution, and per-trace replay."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Akshitha Reddy Lingampally" }]
+dependencies = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "typer>=0.9",
+    "rich>=13.7",
+    "pydantic>=2.5",
+    "opentelemetry-api>=1.25",
+    "opentelemetry-sdk>=1.25",
+]
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "pytest-cov>=4.1", "ruff>=0.4", "mypy>=1.8"]
+[project.scripts]
+aobs = "aobs.cli.main:app"
+[tool.hatch.build.targets.wheel]
+packages = ["src/aobs"]
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "TID", "PT"]
+ignore = ["B008"]
+[tool.mypy]
+strict = true
+python_version = "3.11"
+plugins = ["pydantic.mypy"]
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers"
+testpaths = ["tests"]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

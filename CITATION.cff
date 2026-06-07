@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: agent-observability
+message: "OTEL-compatible observability pipeline for tool-using agents."
+authors: [{family-names: "Lingampally", given-names: "Akshitha Reddy"}]
+date-released: "2025-02-28"
+version: "0.4.0"
+license: "MIT"
+url: "https://github.com/Akshitha024/agent-observability"
