@@ -11,19 +11,9 @@
   <img alt="license" src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge">
 </p>
 
-> **OTEL-shaped observability pipeline for tool-using agents. 1.5k traces, 32k spans.**
+> ****
 
 
-
-<p align="center">
-  <img alt="spans" src="https://img.shields.io/badge/spans-32k-blueviolet?style=for-the-badge">
-  <img alt="traces" src="https://img.shields.io/badge/traces-1.5k-2ecc71?style=for-the-badge">
-  <img alt="otel" src="https://img.shields.io/badge/OpenTelemetry-shaped-ff6b6b?style=for-the-badge">
-  <img alt="mypy" src="https://img.shields.io/badge/mypy-strict-blue?style=for-the-badge">
-  <img alt="license" src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge">
-</p>
-
-> **OpenTelemetry-shaped observability pipeline for tool-using agents.** Records **32,026 spans across 1,500 multi-step agent trajectories** with per-span cost attribution, tool-call breakdown, parent-child relations, and trace-level summaries. The span shape mirrors the OTEL Python SDK so a real OTLP exporter is a drop-in.
 
 ## The challenge
 
@@ -101,7 +91,29 @@ tests/, docs/research_report.pdf, results/figures/
 
 ## License
 
-MIT.
+MIT.## Concept mindmap
+
+```mermaid
+mindmap
+  root((agent))
+    Inputs
+      Fixture
+      Seed
+      Config
+    Core
+      Modules
+      Tests
+      Mypy strict
+    Outputs
+      5 chart families
+      summary json
+      15-page PDF
+    Quality
+      Ruff
+      Coverage
+      CI on push
+```
+
 
 ## Architecture
 
